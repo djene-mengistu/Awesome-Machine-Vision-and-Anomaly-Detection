@@ -6,6 +6,7 @@ Defect classification, detection, and segmentation are important tasks in variou
 
 |Year|Title/Source|Journal/Conference|Code|
 |---|:---|:--|---|
+|2026|[A solder-joint defect inspection framework based on telecentric imaging and a refinement task-decoupled network](https://www.sciencedirect.com/science/article/pii/S0263224126037930)|Measurement|[Code](https://github.com/fqiu-yu/RTDNet)|
 |2026|[Structural defect segmentation using a semi-supervised algorithm integrating YOLO and the segment anything model](https://www.sciencedirect.com/science/article/pii/S0926580525007496)|Automation in Construction|Code not provided|
 |2026|[TRIDENet: A noise-robust and boundary-aware detection framework for industrial surface defects](https://doi.org/10.1016/j.optlastec.2026.114843)|Optics & Laser Technology|[Code](https://github.com/JEFfersusu/TRIDENet)|
 |2026|[UniSpector: Towards Universal Open-set Defect Recognition via Spectral-Contrastive Visual Prompting](https://scholar.google.com/scholar?q=UniSpector%3A%20Towards%20Universal%20Open-set%20Defect%20Recognition%20via%20Spectral-Contrastive%20Visual%20Prompting) |CVPR| <br> Code not verified|
